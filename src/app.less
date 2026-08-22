@@ -1,0 +1,168 @@
+:root {
+  font-family: Vazirmatn, Tahoma, sans-serif !important;
+  color: #ebf1ff;
+  background: #0e1726;
+}
+
+body * {
+  font-family: Vazirmatn, Tahoma, sans-serif !important;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: #0e1726;
+}
+
+body {
+  margin: 0;
+  font-size: 14px;
+  color: #fff;
+  font-family: inherit;
+  background: #0e1726;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+html[dir='rtl'],
+html[dir='rtl'] body,
+html[dir='rtl'] #root,
+.app-direction-shell[dir='rtl'] {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir='ltr'],
+html[dir='ltr'] body,
+html[dir='ltr'] #root,
+.app-direction-shell[dir='ltr'] {
+  direction: ltr;
+  text-align: left;
+}
+
+.app-direction-shell {
+  min-height: 100%;
+}
+
+.ant-layout,
+.ant-layout-sider,
+.ant-layout-content,
+.ant-layout-header,
+.ant-layout-footer {
+  background: transparent;
+}
+
+.ant-pro-sider,
+.ant-layout-sider {
+  background: #0b142b;
+}
+
+html[dir='rtl'] .ant-layout-sider-children {
+  text-align: right;
+  direction: rtl;
+}
+
+html[dir='ltr'] .ant-layout-sider-children {
+  text-align: left;
+  direction: ltr;
+}
+
+html[dir='rtl'] .ant-pro-sider-menu,
+html[dir='rtl'] .ant-menu,
+html[dir='rtl'] .ant-menu-dark,
+html[dir='rtl'] .ant-menu-dark .ant-menu-submenu-title,
+html[dir='rtl'] .ant-menu-dark .ant-menu-item {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir='ltr'] .ant-pro-sider-menu,
+html[dir='ltr'] .ant-menu,
+html[dir='ltr'] .ant-menu-dark,
+html[dir='ltr'] .ant-menu-dark .ant-menu-submenu-title,
+html[dir='ltr'] .ant-menu-dark .ant-menu-item {
+  direction: ltr;
+  text-align: left;
+}
+
+html[dir='rtl'] .ant-pro-sider-menu .ant-menu-item,
+html[dir='rtl'] .ant-pro-sider-menu .ant-menu-submenu-title,
+html[dir='rtl'] .ant-menu-dark .ant-menu-item,
+html[dir='rtl'] .ant-menu-dark .ant-menu-submenu-title {
+  justify-content: flex-end;
+}
+
+html[dir='ltr'] .ant-pro-sider-menu .ant-menu-item,
+html[dir='ltr'] .ant-pro-sider-menu .ant-menu-submenu-title,
+html[dir='ltr'] .ant-menu-dark .ant-menu-item,
+html[dir='ltr'] .ant-menu-dark .ant-menu-submenu-title {
+  justify-content: flex-start;
+}
+
+html[dir='rtl'] .ant-menu-item .anticon,
+html[dir='rtl'] .ant-pro-sider-menu-item .anticon {
+  margin-left: 12px;
+  margin-right: 0;
+  color: #8fa8cd;
+}
+
+html[dir='ltr'] .ant-menu-item .anticon,
+html[dir='ltr'] .ant-pro-sider-menu-item .anticon {
+  margin-left: 0;
+  margin-right: 12px;
+  color: #8fa8cd;
+}
+
+.ant-menu-item,
+.ant-menu-submenu-title,
+.ant-pro-sider-menu-link,
+.ant-pro-sider-menu-title,
+.ant-pro-sider-link-title {
+  color: rgba(255, 255, 255, 92%);
+  font-weight: 500;
+}
+
+.ant-menu-item-selected,
+.ant-pro-sider-menu-item-selected,
+.ant-menu-item-active,
+.ant-pro-sider-menu-item-active {
+  background: rgba(41, 111, 214, 24%) !important;
+  color: #fff !important;
+}
+
+.ant-menu-item-selected .anticon,
+.ant-menu-item-active .anticon {
+  color: #fff !important;
+}
+
+.ant-menu-item:hover,
+.ant-menu-submenu-title:hover {
+  color: #fff !important;
+}
+
+.ant-menu-item a,
+.ant-menu-item span,
+.ant-menu-submenu-title,
+.ant-pro-sider-link-title {
+  font-family: Vazirmatn, sans-serif;
+}
+
+.ant-pro-layout-sider {
+  .ant-pro-layout-logo {
+    color: #fff !important;
+
+    * {
+      color: #fff !important;
+    }
+  }
+}
+
+.ant-pro-sider-logo h1 {
+  color: #fff !important;
+}
