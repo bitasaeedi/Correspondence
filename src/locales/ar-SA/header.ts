@@ -1,5 +1,6 @@
 export default {
   'common.search': 'البحث عن كتاب ...',
+  'common.mobile.search': 'البحث كتاب',
   'common.new-letter': 'خطاب جديد',
   'common.new-request': 'طلب جديد',
   'common.arabic': 'العربية (AR)',

@@ -44,7 +44,7 @@ const LoginPage: React.FC = () => {
 
         <Form className="login-form" layout="vertical" onFinish={onFinish}>
           <Form.Item
-            label={<span className="label">USERNAME (ADMIN)</span>}
+            label={<span className="label">username (admin)</span>}
             name="username"
             rules={[{ required: true }]}
           >
@@ -55,7 +55,7 @@ const LoginPage: React.FC = () => {
           </Form.Item>
 
           <Form.Item
-            label={<span className="label">PASSWORD</span>}
+            label={<span className="label">password</span>}
             name="password"
             rules={[{ required: true }]}
           >
@@ -73,7 +73,7 @@ const LoginPage: React.FC = () => {
               loading={loading}
               block
             >
-              SIGN IN (DEMO MODE)
+              sign in 
             </Button>
           </Form.Item>
         </Form>

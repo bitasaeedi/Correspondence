@@ -256,13 +256,34 @@ html[dir='ltr'] .app-header-btn .anticon {
 
 @media (max-width: 1100px) {
   .app-header-bar {
-    flex-direction: column;
-    align-items: stretch;
+    padding: 7px 12px;
     gap: 12px;
-    padding: 14px 14px 12px;
+ 
   }
-
+.app-header-right{
+  gap: 10px;
+  padding:  9px;
+  min-width: 160px;
+  font-size: 10px;
+}
   .app-header-actions {
     justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header-user-trigger {
+   display: none;
+  }
+
+  .language-btn {
+    display: none;
+  }
+  .app-header-btn{
+    font-size: 10px;
+    padding: 0 7px;
+  }
+  .app-header-actions {
+    gap: 8px;
   }
 }

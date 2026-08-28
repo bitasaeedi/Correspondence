@@ -24,7 +24,6 @@ export default {
   'scanner.enhancing': 'Enhancing scanned document...',
   'scanner.scanPreview': 'Scan',
   'scanner.pdfPreview': 'PDF',
-  'scanner.modeLabel': 'Scan mode',
   'scanner.mode.original': 'Original',
   'scanner.mode.color': 'Color',
   'scanner.mode.grayscale': 'Grayscale',

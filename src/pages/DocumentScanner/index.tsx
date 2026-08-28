@@ -301,8 +301,12 @@ const DocumentScannerPage: React.FC = () => {
   }));
 
   return (
-    <PageContainer ghost title={t('menu.document-scanner')}>
+    <PageContainer ghost title=' '>
+        <div className="document-scanner-page__title">
+          {t('menu.document-scanner')}
+        </div>
       <div className="document-scanner-page">
+      
         {opencvLoading && step === 'idle' && (
           <Alert
             type="info"
@@ -317,7 +321,7 @@ const DocumentScannerPage: React.FC = () => {
             <div className="document-scanner-idle__icon">
               <CameraOutlined />
             </div>
-            <p className="document-scanner-idle__text">{t('scanner.description')}</p>
+
             <Button
               type="primary"
               size="large"
@@ -339,7 +343,6 @@ const DocumentScannerPage: React.FC = () => {
 
         {step === 'edit' && capturedImage && (
           <div className="document-scanner-edit">
-            <p className="document-scanner-edit__hint">{t('scanner.adjustCorners')}</p>
 
             {!opencvReady && !opencvLoading && (
               <Alert
@@ -391,12 +394,9 @@ const DocumentScannerPage: React.FC = () => {
 
         {step === 'result' && resultImage && (
           <div className="document-scanner-result">
-            <h3>{t('scanner.result')}</h3>
 
             <div className="document-scanner-result__modes">
-              <span className="document-scanner-result__mode-label">
-                {t('scanner.modeLabel')}
-              </span>
+           
               <div className="document-scanner-result__mode-scroll">
                 <Segmented
                   value={scanMode}
@@ -407,7 +407,7 @@ const DocumentScannerPage: React.FC = () => {
               </div>
             </div>
 
-            <Segmented
+            {/* <Segmented
               className="document-scanner-result__tabs"
               value={previewKind}
               disabled={processing}
@@ -416,7 +416,7 @@ const DocumentScannerPage: React.FC = () => {
                 { label: t('scanner.scanPreview'), value: 'scan' },
                 { label: t('scanner.pdfPreview'), value: 'pdf', disabled: !pdf },
               ]}
-            />
+            /> */}
 
             <div className="document-scanner-result__preview">
               {processing ? (
@@ -437,7 +437,7 @@ const DocumentScannerPage: React.FC = () => {
               )}
             </div>
 
-            <div className="document-scanner-actions">
+            <div className="document-scanner-actions action-wrap">
               <Button icon={<ArrowLeftOutlined />} onClick={resetScan}>
                 {t('scanner.startOver')}
               </Button>

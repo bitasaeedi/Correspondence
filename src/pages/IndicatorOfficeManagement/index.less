@@ -1,0 +1,49 @@
+.indicator-office-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.indicator-office-page__toolbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.indicator-office-page__table {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.indicator-office-page__table .ant-table {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.indicator-office-page__table .ant-table-thead > tr > th {
+  background: rgba(37, 89, 184, 0.08);
+  color: black;
+}
+
+.indicator-office-page__form {
+  margin-top: 8px;
+}
+
+.indicator-office-page__form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+html[dir='rtl'] .indicator-office-page__toolbar {
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .indicator-office-page__toolbar {
+    justify-content: stretch;
+  }
+
+  .indicator-office-page__toolbar .ant-btn {
+    width: 100%;
+  }
+}

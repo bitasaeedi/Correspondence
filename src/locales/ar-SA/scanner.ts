@@ -24,7 +24,6 @@ export default {
   'scanner.enhancing': 'جاري تحسين المستند الممسوح...',
   'scanner.scanPreview': 'المسح',
   'scanner.pdfPreview': 'PDF',
-  'scanner.modeLabel': 'وضع المسح',
   'scanner.mode.original': 'الأصلي',
   'scanner.mode.color': 'ملون',
   'scanner.mode.grayscale': 'رمادي',

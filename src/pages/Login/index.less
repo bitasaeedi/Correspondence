@@ -89,7 +89,7 @@ body,
   color: #fff !important;
   font-size: 19px !important;
   margin: 0;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -113,6 +113,7 @@ body,
   letter-spacing: 1px;
 }
 
+// inputs styles
 .input,
 .password-input {
   background: rgba(255, 255, 255, 3%);
@@ -122,19 +123,38 @@ body,
   border-radius: 4px;
 }
 
-.password-input {
-  background: #fff;
-  color: #000;
+// input.password
+.ant-input-affix-wrapper-focused , .ant-input-affix-wrapper:hover , .ant-input {
+  background-color: transparent !important;
+  border-color: #1d293d !important;
+  color: #fff;
 }
+
+
+.ant-input:focus , .ant-input:hover {
+  background-color: rgba(255, 255, 255, 3%) ;
+  color: #ffffff;
+  border-color: #1d293d !important;
+}
+
+.ant-input-affix-wrapper , .ant-input::placeholder {
+  color: #ffffff7c !important;
+  font-size: 12px !important;
+}
+
+//eye icon for password input
+.ant-input-password-icon  , .ant-input-password-icon:hover {
+  color: #8c8c8c !important;
+}
+
 
 .signin-button {
   background: @primary-blue;
   border: none;
   height: 40px;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-weight: 700;
   letter-spacing: 1px;
-  font-size: 12px !important;
+  font-size: 13px !important;
 }
 
 

@@ -55,6 +55,18 @@ export default defineConfig({
       icon: 'BookOutlined',
     },
     {
+      name: 'user',
+      path: '/user',
+      component: './UserManagement',
+      icon: 'UserOutlined',
+    },
+    {
+      name: 'indicator-office',
+      path: '/indicator-office',
+      component: './IndicatorOfficeManagement',
+      icon: 'FolderOutlined',
+    },
+    {
       name: 'document-scanner',
       path: '/scanner',
       component: './DocumentScanner',

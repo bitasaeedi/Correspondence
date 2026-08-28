@@ -7,11 +7,13 @@ import {
   SearchOutlined,
 } from '@ant-design/icons';
 import { getLocale, setLocale, useIntl } from '@umijs/max';
-import { Button, Dropdown } from 'antd';
+import { Button, Dropdown ,Grid } from 'antd';
 import React from 'react';
 import './index.less';
+const { useBreakpoint } = Grid;
 
 const AppHeader: React.FC = () => {
+  const screens = useBreakpoint();
   const { formatMessage } = useIntl();
   const locale = getLocale();
   const isRtl = locale.startsWith('ar');
@@ -78,7 +80,11 @@ const AppHeader: React.FC = () => {
       <div className="app-header-bar">
         <div className="app-header-right">
           <SearchOutlined />
-          <div>{t('common.search')}</div>
+          <div>
+      {screens.md
+        ? t('common.search')
+        : t('common.mobile.search')}
+    </div>
         </div>
 
         <div className="app-header-left">
@@ -96,7 +102,7 @@ const AppHeader: React.FC = () => {
               {t('common.new-request')}
             </Button>
             <Button
-              className="app-header-btn app-header-btn--muted"
+              className="app-header-btn app-header-btn--muted language-btn"
               icon={<GlobalOutlined />}
               onClick={handleLanguageToggle}
             >

@@ -1,5 +1,6 @@
 export default {
   'common.search': 'Search for a document ...',
+  'common.mobile.search': 'Search document',
   'common.new-letter': 'New Letter',
   'common.new-request': 'New Request',
   'common.arabic': 'Arabic (AR)',
