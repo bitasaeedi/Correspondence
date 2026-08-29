@@ -3,6 +3,7 @@ import menu from './en-US/menu';
 import scanner from './en-US/scanner';
 import userManagement from './en-US/userManagement';
 import indicatorOffice from './en-US/indicatorOffice';
+import officialLetter from './en-US/officialLetter';
 
 export default {
   ...header,
@@ -10,4 +11,5 @@ export default {
   ...scanner,
   ...userManagement,
   ...indicatorOffice,
+  ...officialLetter,
 };

@@ -1,0 +1,66 @@
+.pageWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.editorContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.editorContent {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  min-height: 0;
+}
+
+/* Custom scrollbar styling */
+.editorContent::-webkit-scrollbar {
+  width: 10px;
+}
+
+.editorContent::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+.editorContent::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.editorContent::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@media (max-width: 768px) {
+  .pageWrapper {
+    position: static;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .editorContent {
+    padding: 12px 8px;
+  }
+}

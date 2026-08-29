@@ -80,7 +80,7 @@ export default (props: any) => {
   };
   const { initialState, loading, setInitialState } = initialInfo;
   const userConfig = {
-  "title": "نظام المراسلات",
+  "title": "Masarsense",
   "navTheme": "realDark",
   "siderWidth": 280
 };

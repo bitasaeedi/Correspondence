@@ -37,7 +37,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "preset",
@@ -50,7 +50,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 9
+        "register": 4
       },
       "enableBy": "register",
       "type": "preset",
@@ -63,7 +63,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 2
       },
       "enableBy": "register",
       "type": "preset",
@@ -97,7 +97,7 @@
             1
           ]
         },
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
@@ -113,24 +113,10 @@
           "modifyRoutes": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -147,7 +133,7 @@
             0
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -161,29 +147,15 @@
       "time": {
         "hooks": {
           "modifyAppData": [
-            14
+            9
           ],
           "onGenerateFiles": [
             1,
             5,
-            8,
-            3,
-            9,
-            11,
-            5,
-            6,
-            6,
-            4,
-            3,
-            5,
-            3,
-            7,
-            5,
-            7,
-            2
+            3
           ]
         },
-        "register": 12
+        "register": 11
       },
       "enableBy": "register",
       "type": "plugin",
@@ -199,21 +171,7 @@
           "addEntryCode": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
+            0
           ]
         },
         "register": 0
@@ -232,6 +190,7 @@
           "onCheckConfig": [
             0,
             0,
+            0,
             0
           ],
           "onCheck": [
@@ -241,19 +200,10 @@
             0,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -267,7 +217,7 @@
       "time": {
         "hooks": {
           "onCheck": [
-            0
+            1
           ]
         },
         "register": 0
@@ -283,7 +233,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -299,10 +249,11 @@
           "modifyConfig": [
             0,
             0,
+            0,
             0
           ]
         },
-        "register": 5
+        "register": 3
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1201,7 +1152,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 40
+        "register": 42
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1227,7 +1178,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 11
+        "register": 9
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1247,15 +1198,6 @@
             0
           ],
           "modifyHTMLFavicon": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
@@ -1273,20 +1215,6 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
             0,
             1,
             0
@@ -1294,24 +1222,10 @@
           "addRuntimePlugin": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1324,7 +1238,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1341,7 +1255,7 @@
             0
           ],
           "addBeforeMiddlewares": [
-            1
+            2
           ]
         },
         "register": 17
@@ -1356,7 +1270,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1369,7 +1283,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
@@ -1384,51 +1298,9 @@
           "onGenerateFiles": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addEntryImports": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0,
@@ -1450,7 +1322,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1464,58 +1336,17 @@
       "time": {
         "hooks": {
           "modifyConfig": [
-            0,
+            1,
+            1,
             0,
             0
           ],
           "onGenerateFiles": [
             38,
-            17,
-            19,
-            7,
-            17,
-            13,
-            11,
-            14,
-            14,
-            10,
-            7,
-            13,
-            4,
-            12,
-            9,
-            10,
-            4
+            20,
+            13
           ],
           "addPolyfillImports": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0,
@@ -1537,34 +1368,6 @@
       "time": {
         "hooks": {
           "addPolyfillImports": [
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0,
@@ -1587,26 +1390,12 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
-            32,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
+            35,
             0,
             0
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1632,7 +1421,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1646,20 +1435,6 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0
@@ -1682,43 +1457,15 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
+            6,
             5,
-            3,
             7,
-            3,
-            5,
-            3,
-            3,
-            2,
-            8,
             4,
-            6,
-            3,
             4,
-            2,
-            6,
-            2,
-            5,
-            3,
-            4,
-            3,
-            5,
-            3,
-            7,
-            6,
-            3,
-            2,
-            8,
-            2,
-            5,
-            2,
-            5,
-            3,
-            3,
-            2
+            4
           ]
         },
-        "register": 3
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1770,23 +1517,9 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
-            184,
-            8,
-            6,
-            5,
-            6,
-            8,
-            6,
-            6,
-            6,
-            6,
-            5,
-            7,
-            3,
-            6,
-            5,
-            8,
-            4
+            231,
+            9,
+            5
           ]
         },
         "register": 2
@@ -1832,7 +1565,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1871,20 +1604,6 @@
       "time": {
         "hooks": {
           "onGenerateFiles": [
-            4,
-            1,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
             1,
             0,
             0
@@ -1915,7 +1634,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 289
+        "register": 284
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1928,7 +1647,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1995,7 +1714,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -2008,7 +1727,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/preset-umi/dist/features/reactCompiler/reactCompiler.js",
@@ -2023,6 +1742,7 @@
           "modifyConfig": [
             0,
             0,
+            0,
             0
           ],
           "modifyAppData": [
@@ -2035,30 +1755,12 @@
             1
           ],
           "onDevCompileDone": [
-            1
+            0
           ],
           "addHTMLHeadScripts": [
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addHTMLStyles": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
@@ -2086,7 +1788,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 12
+        "register": 14
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
@@ -2099,10 +1801,10 @@
       "time": {
         "hooks": {
           "modifyUniBundler": [
-            422
+            73
           ]
         },
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2115,7 +1817,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2128,7 +1830,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 15
+        "register": 16
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2142,10 +1844,10 @@
       "time": {
         "hooks": {
           "modifyAppData": [
-            7
+            5
           ]
         },
-        "register": 17
+        "register": 16
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
@@ -2261,7 +1963,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2326,7 +2028,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2339,7 +2041,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2404,7 +2106,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2417,7 +2119,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2433,40 +2135,12 @@
           "addRuntimePlugin": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
             0
           ],
           "onGenerateFiles": [
             0,
-            0,
-            0,
-            0,
-            0,
             1,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            1
           ],
           "addTmpGenerateWatcherPaths": [
             0
@@ -2502,6 +2176,7 @@
           "modifyConfig": [
             1,
             0,
+            0,
             0
           ],
           "modifyAppData": [
@@ -2512,34 +2187,6 @@
           ],
           "addEntryImportsAhead": [
             0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0,
@@ -2548,59 +2195,17 @@
           ],
           "addRuntimePlugin": [
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            1,
             0
           ],
           "addRuntimePluginKey": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "onGenerateFiles": [
-            2,
             1,
             0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1,
-            1,
-            1,
-            1,
-            0,
-            1,
-            0,
-            1,
             0
           ],
           "addExtraBabelPlugins": [
@@ -2638,81 +2243,25 @@
           "addRuntimePlugin": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addRuntimePluginKey": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "onGenerateFiles": [
+            0,
             1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addExtraModels": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -2730,25 +2279,12 @@
           "modifyConfig": [
             0,
             0,
+            0,
             0
           ],
           "addLayouts": [
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            1,
             0
           ],
           "modifyAppData": [
@@ -2757,62 +2293,20 @@
           "addRuntimePlugin": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addRuntimePluginKey": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0
           ],
           "onGenerateFiles": [
             2,
-            3,
-            1,
             2,
-            3,
-            2,
-            2,
-            2,
-            2,
-            1,
-            1,
-            1,
-            0,
-            3,
-            2,
-            1,
             1
           ]
         },
-        "register": 2
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -2831,51 +2325,9 @@
             0,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "addRuntimePlugin": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0
@@ -2883,40 +2335,12 @@
           "addRuntimePluginKey": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "onGenerateFiles": [
-            17,
-            3,
-            3,
-            2,
-            4,
-            5,
-            2,
-            3,
-            3,
-            3,
-            3,
-            4,
-            3,
-            4,
-            3,
-            3,
-            3
+            15,
+            6,
+            4
           ],
           "addTmpGenerateWatcherPaths": [
             2
@@ -2949,48 +2373,20 @@
       "time": {
         "hooks": {
           "addRuntimePlugin": [
-            1,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0,
             0,
             0
           ],
           "onGenerateFiles": [
-            11,
-            8,
-            8,
-            6,
-            14,
-            7,
-            7,
-            7,
-            8,
-            7,
-            8,
-            9,
-            5,
-            7,
-            7,
-            8,
-            6
+            15,
+            12,
+            10
           ],
           "addTmpGenerateWatcherPaths": [
             0
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -3019,24 +2415,10 @@
           "addRuntimePluginKey": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ]
         },
-        "register": 1
+        "register": 0
       },
       "enableBy": "register",
       "type": "plugin",
@@ -3049,7 +2431,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/plugins/dist/qiankun/master.js",
@@ -3061,7 +2443,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "type": "plugin",
       "path": "/Users/bitasaeedi/my projects/Correspondence/node_modules/@umijs/plugins/dist/qiankun/slave.js",
@@ -3073,7 +2455,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -3089,39 +2471,11 @@
           "addRuntimePluginKey": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
             0
           ],
           "onGenerateFiles": [
+            2,
             1,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            1,
-            1,
-            1,
-            1,
-            1,
-            0,
             0
           ]
         },
@@ -3138,7 +2492,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -3151,7 +2505,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
@@ -3164,7 +2518,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 0
       },
       "enableBy": "config",
       "type": "plugin",
@@ -3178,6 +2532,7 @@
       "time": {
         "hooks": {
           "modifyConfig": [
+            0,
             0,
             0,
             0
@@ -3305,6 +2660,12 @@
         "icon": "UserOutlined"
       },
       {
+        "name": "indicator-office",
+        "path": "/indicator-office",
+        "component": "./IndicatorOfficeManagement",
+        "icon": "FolderOutlined"
+      },
+      {
         "name": "document-scanner",
         "path": "/scanner",
         "component": "./DocumentScanner",
@@ -3313,7 +2674,7 @@
       {
         "name": "new-official-letter",
         "path": "/new-letter",
-        "component": "./Home",
+        "component": "./OfficialLetterWriting",
         "icon": "FileAddOutlined"
       },
       {
@@ -3440,6 +2801,12 @@
         "icon": "UserOutlined"
       },
       {
+        "name": "indicator-office",
+        "path": "/indicator-office",
+        "component": "./IndicatorOfficeManagement",
+        "icon": "FolderOutlined"
+      },
+      {
         "name": "document-scanner",
         "path": "/scanner",
         "component": "./DocumentScanner",
@@ -3448,7 +2815,7 @@
       {
         "name": "new-official-letter",
         "path": "/new-letter",
-        "component": "./Home",
+        "component": "./OfficialLetterWriting",
         "icon": "FileAddOutlined"
       },
       {
@@ -4504,13 +3871,13 @@
       "name": "new-official-letter",
       "path": "/new-letter",
       "icon": "FileAddOutlined",
-      "file": "@/pages/Home/index.tsx",
+      "file": "@/pages/OfficialLetterWriting/index.tsx",
       "parentId": "ant-design-pro-layout",
       "id": "9",
       "absPath": "/new-letter",
-      "__content": "import Guide from '@/components/Guide';\nimport { trim } from '@/utils/format';\nimport { PageContainer } from '@ant-design/pro-components';\nimport { useModel } from '@umijs/max';\nimport styles from './index.less';\n\nconst HomePage: React.FC = () => {\n  const { name } = useModel('global');\n  return (\n    <PageContainer ghost>\n      <div className={styles.container}>\n        <Guide name={trim(name)} />\n      </div>\n    </PageContainer>\n  );\n};\n\nexport default HomePage;\n",
+      "__content": "import React, { useCallback, useRef } from 'react';\nimport { PageContainer } from '@ant-design/pro-components';\nimport { useIntl, getLocale } from '@umijs/max';\nimport { message } from 'antd';\nimport Ribbon from './components/Ribbon';\nimport EditorCanvas from './components/EditorCanvas';\nimport TableModal from './components/TableModal';\nimport { useDocumentEditor } from './hooks/useDocumentEditor';\nimport { useDocxExport } from './hooks/useDocxExport';\nimport { useDocxImport } from './hooks/useDocxImport';\nimport { formatDateToday, generateReferenceNumber } from './utils/formatting';\nimport styles from './index.module.less';\n\nconst OfficialLetterWriting: React.FC = () => {\n  const { formatMessage } = useIntl();\n  const locale = getLocale();\n  const isRtl = locale.startsWith('ar');\n  const editorRef = useRef<HTMLDivElement>(null);\n\n  const documentState = useDocumentEditor();\n  const { exportAsWord } = useDocxExport();\n  const { importDocx } = useDocxImport();\n\n  const [activeTab, setActiveTab] = React.useState<'home' | 'insert' | 'layout' | 'review' | 'file'>('home');\n  const [showTableModal, setShowTableModal] = React.useState(false);\n\n  // Handle editor commands\n  const handleCommand = useCallback((command: string, arg: string = '') => {\n    document.execCommand('styleWithCSS', false, 'true');\n    document.execCommand(command, false, arg);\n    updateActiveStyles();\n  }, []);\n\n  const updateActiveStyles = () => {\n    documentState.updateActiveStyles({\n      bold: document.queryCommandState('bold'),\n      italic: document.queryCommandState('italic'),\n      underline: document.queryCommandState('underline'),\n      strikethrough: document.queryCommandState('strikeThrough'),\n      insertOrderedList: document.queryCommandState('insertOrderedList'),\n      insertUnorderedList: document.queryCommandState('insertUnorderedList'),\n    });\n  };\n\n  // Insert Table\n  const insertTable = useCallback((rows: number, cols: number) => {\n    let tableHtml = '<table style=\"width: 100%; border-collapse: collapse; margin: 16px 0;\"><thead><tr style=\"background-color: #f1f5f9;\">';\n\n    for (let c = 1; c <= cols; c++) {\n      tableHtml += `<th style=\"border: 1px solid #cbd5e1; padding: 8px; font-weight: bold;\">Column ${c}</th>`;\n    }\n    tableHtml += '</tr></thead><tbody>';\n\n    for (let r = 1; r <= rows; r++) {\n      tableHtml += '<tr>';\n      for (let c = 1; c <= cols; c++) {\n        tableHtml += `<td style=\"border: 1px solid #cbd5e1; padding: 8px;\">Cell ${r}-${c}</td>`;\n      }\n      tableHtml += '</tr>';\n    }\n\n    tableHtml += '</tbody></table>';\n    handleCommand('insertHTML', tableHtml);\n  }, [handleCommand]);\n\n  // Insert Official Header\n  const insertOfficialHeader = useCallback(() => {\n    const todayDate = formatDateToday(locale);\n    const refNumber = generateReferenceNumber();\n\n    const headerHtml = `\n      <div style=\"border-bottom: 2px double #1f2937; padding-bottom: 16px; margin-bottom: 24px;\">\n        <table style=\"width: 100%; border-collapse: collapse; border: none !important;\">\n          <tr style=\"border: none !important;\">\n            <td style=\"width: 30%; border: none !important; font-size: 11px; vertical-align: top; text-align: ${isRtl ? 'right' : 'left'};\">\n              <div><strong>${formatMessage({ id: 'officialLetter.defaults.refNumber' })}</strong> ${refNumber}</div>\n              <div><strong>${formatMessage({ id: 'officialLetter.defaults.date' })}</strong> ${todayDate}</div>\n              <div><strong>${formatMessage({ id: 'officialLetter.defaults.attachments' })}</strong> ${formatMessage({ id: 'officialLetter.defaults.noAttachments' })}</div>\n            </td>\n            <td style=\"width: 40%; border: none !important; text-align: center; vertical-align: top;\">\n              <h2 style=\"font-size: 16px; font-weight: bold; margin: 0; color: #1f2937;\">${formatMessage({ id: 'officialLetter.defaults.systemTitle' })}</h2>\n              <h3 style=\"font-size: 12px; font-weight: bold; margin: 4px 0 0 0; color: #64748b;\">${formatMessage({ id: 'officialLetter.defaults.platformTitle' })}</h3>\n            </td>\n            <td style=\"width: 30%; border: none !important; text-align: ${isRtl ? 'left' : 'right'}; vertical-align: top; font-size: 10px; color: #94a3b8;\">\n              ${formatMessage({ id: 'officialLetter.defaults.approvedDocument' })}\n            </td>\n          </tr>\n        </table>\n      </div>\n      <p><strong>${formatMessage({ id: 'officialLetter.defaults.greeting' })}</strong></p>\n      <p>${formatMessage({ id: 'officialLetter.defaults.bodyText' })}</p>\n    `;\n    handleCommand('insertHTML', headerHtml);\n  }, [locale, isRtl, handleCommand, formatMessage]);\n\n  // Insert Signature Block\n  const insertSignatureBlock = useCallback(() => {\n    const signatureHtml = `\n      <div style=\"margin-top: 40px; border-top: 1px dashed #cbd5e1; padding-top: 16px;\">\n        <table style=\"width: 100%; border-collapse: collapse; border: none !important;\">\n          <tr style=\"border: none !important;\">\n            <td style=\"width: 50%; border: none !important; font-size: 11px; color: #64748b; text-align: ${isRtl ? 'right' : 'left'};\">\n              <strong>${formatMessage({ id: 'officialLetter.signature.authorTitle' })}</strong><br/>\n              ${formatMessage({ id: 'officialLetter.signature.authorPlaceholder' })}<br/>\n              <small>${formatMessage({ id: 'officialLetter.signature.authorStatus' })}</small>\n            </td>\n            <td style=\"width: 50%; border: none !important; font-size: 11px; color: #64748b; text-align: ${isRtl ? 'left' : 'right'};\">\n              <strong>${formatMessage({ id: 'officialLetter.signature.approverTitle' })}</strong><br/>\n              ${formatMessage({ id: 'officialLetter.signature.approverPlaceholder' })}<br/>\n              <small>${formatMessage({ id: 'officialLetter.signature.approverStatus' })}</small>\n            </td>\n          </tr>\n        </table>\n      </div>\n    `;\n    handleCommand('insertHTML', signatureHtml);\n  }, [isRtl, handleCommand, formatMessage]);\n\n  // Insert Divider\n  const insertDivider = useCallback(() => {\n    handleCommand('insertHorizontalRule');\n  }, [handleCommand]);\n\n  // Insert Today's Date\n  const insertDate = useCallback(() => {\n    const todayDate = formatDateToday(locale);\n    handleCommand('insertHTML', `<span><strong>${todayDate}</strong></span>`);\n  }, [locale, handleCommand]);\n\n  // Print\n  const handlePrint = useCallback(() => {\n    const editor = document.querySelector('[contenteditable=\"true\"]') as HTMLDivElement;\n    if (!editor) return;\n\n    const printContent = editor.innerHTML;\n    const printWindow = window.open('', '_blank');\n\n    if (!printWindow) {\n      message.warning(formatMessage({ id: 'officialLetter.alerts.popupBlockWarning' }));\n      return;\n    }\n\n    const margin = \n      documentState.marginSize === 'compact' ? '1.5cm' :\n      documentState.marginSize === 'wide' ? '3.5cm' :\n      '2.5cm';\n\n    printWindow.document.write(`\n      <html>\n        <head>\n          <title>${formatMessage({ id: 'officialLetter.header.title' })}</title>\n          <style>\n            @page { \n              size: A4 ${documentState.orientation}; \n              margin: ${margin};\n            }\n            body {\n              font-family: Georgia, serif;\n              direction: ${isRtl ? 'rtl' : 'ltr'};\n              text-align: ${isRtl ? 'right' : 'left'};\n              line-height: ${documentState.lineHeight};\n              font-size: 12pt;\n              color: #1f2937;\n            }\n            table { border-collapse: collapse; width: 100%; }\n            th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: ${isRtl ? 'right' : 'left'}; }\n            th { background-color: #f1f5f9; }\n            h1, h2, h3, h4, h5, h6 { page-break-after: avoid; }\n            .signature-block { page-break-inside: avoid; }\n          </style>\n        </head>\n        <body onload=\"window.print(); window.close();\">\n          ${printContent}\n        </body>\n      </html>\n    `);\n    printWindow.document.close();\n  }, [documentState, isRtl, formatMessage]);\n\n  // Copy Text\n  const handleCopyText = useCallback(() => {\n    const editor = document.querySelector('[contenteditable=\"true\"]') as HTMLDivElement;\n    if (!editor) return;\n\n    const plainText = editor.innerText || '';\n    navigator.clipboard.writeText(plainText);\n    message.success(formatMessage({ id: 'officialLetter.alerts.copySuccess' }));\n  }, [formatMessage]);\n\n  // Export as Word\n  const handleExport = useCallback(() => {\n    const editor = document.querySelector('[contenteditable=\"true\"]') as HTMLDivElement;\n    if (!editor) return;\n\n    const filename = `official_letter_${Date.now()}`;\n    exportAsWord(editor.innerHTML, filename, {\n      marginSize: documentState.marginSize,\n      orientation: documentState.orientation,\n      pageBgColor: documentState.pageBgColor,\n      locale,\n    });\n  }, [documentState, locale, exportAsWord]);\n\n  // Import Word Document\n  const handleImportDocument = useCallback(\n    (file: File) => {\n      importDocx(\n        file,\n        (html) => {\n          documentState.updateContent(html);\n          message.success(formatMessage({ id: 'officialLetter.file.uploadDocx' }));\n          setActiveTab('home');\n        },\n        (error) => {\n          message.error(formatMessage({ id: 'officialLetter.alerts.importError' }));\n          console.error(error);\n        },\n      );\n    },\n    [importDocx, documentState, formatMessage],\n  );\n\n  // Clear Document\n  const handleClear = useCallback(() => {\n    if (window.confirm(formatMessage({ id: 'officialLetter.alerts.clearConfirm' }))) {\n      documentState.clearDocument();\n    }\n  }, [documentState, formatMessage]);\n\n  return (\n    <PageContainer ghost className={styles.container}>\n      <div className={styles.editorContainer}>\n        {/* Ribbon */}\n        <Ribbon\n          activeTab={activeTab}\n          onTabChange={setActiveTab}\n          onCommand={handleCommand}\n          activeStyles={documentState.activeStyles}\n          fontSize={documentState.fontSize}\n          onFontSizeChange={(size) => documentState.updateStyle('fontSize', size)}\n          fontFamily={documentState.fontFamily}\n          onFontFamilyChange={(font) => documentState.updateStyle('fontFamily', font)}\n          lineHeight={documentState.lineHeight}\n          onLineHeightChange={(height) => documentState.updateStyle('lineHeight', height)}\n          textColor={documentState.textColor}\n          onTextColorChange={(color) => documentState.updateStyle('textColor', color)}\n          highlightColor={documentState.highlightColor}\n          onHighlightColorChange={(color) => documentState.updateStyle('highlightColor', color)}\n          marginSize={documentState.marginSize}\n          onMarginChange={(size) => documentState.updateStyle('marginSize', size)}\n          orientation={documentState.orientation}\n          onOrientationChange={(orientation) => documentState.updateStyle('orientation', orientation)}\n          pageBgColor={documentState.pageBgColor}\n          onPageBgColorChange={(color) => documentState.updateStyle('pageBgColor', color)}\n          watermark={documentState.watermark}\n          onWatermarkChange={(watermark) => documentState.updateStyle('watermark', watermark)}\n          content={documentState.content}\n          onTableClick={() => setShowTableModal(true)}\n          onInsertHeader={insertOfficialHeader}\n          onInsertSignature={insertSignatureBlock}\n          onInsertDivider={insertDivider}\n          onInsertDate={insertDate}\n          onPrint={handlePrint}\n          onCopyText={handleCopyText}\n          onUpload={handleImportDocument}\n          onExport={handleExport}\n          onClear={handleClear}\n          isWordLayout={documentState.isWordLayout}\n          onToggleFullscreen={documentState.toggleFullscreen}\n          isRtl={isRtl}\n        />\n\n        {/* Editor Canvas - Content Area */}\n        <div className={styles.editorContent} style={{ direction: isRtl ? 'rtl' : 'ltr' }}>\n          <EditorCanvas\n            content={documentState.content}\n            onContentChange={(html) => documentState.updateContent(html)}\n            onStyleUpdate={documentState.updateActiveStyles}\n            isWordLayout={documentState.isWordLayout}\n            marginSize={documentState.marginSize}\n            orientation={documentState.orientation}\n            pageBgColor={documentState.pageBgColor}\n            watermark={documentState.watermark}\n            fontFamily={documentState.fontFamily}\n            lineHeight={documentState.lineHeight}\n            isRtl={isRtl}\n          />\n        </div>\n\n        {/* Table Modal */}\n        <TableModal\n          isVisible={showTableModal}\n          onClose={() => setShowTableModal(false)}\n          onInsert={insertTable}\n          isRtl={isRtl}\n        />\n      </div>\n    </PageContainer>\n  );\n};\n\nexport default OfficialLetterWriting;\n",
       "__isJSFile": true,
-      "__absFile": "/Users/bitasaeedi/my projects/Correspondence/src/pages/Home/index.tsx"
+      "__absFile": "/Users/bitasaeedi/my projects/Correspondence/src/pages/OfficialLetterWriting/index.tsx"
     },
     "10": {
       "name": "new-official-request",
@@ -6316,8 +5683,13 @@
             "imports": [],
             "format": "esm"
           },
+          "src/locales/ar-SA/officialLetter.ts": {
+            "bytes": 8450,
+            "imports": [],
+            "format": "esm"
+          },
           "src/locales/ar-SA.ts": {
-            "bytes": 319,
+            "bytes": 393,
             "imports": [
               {
                 "path": "src/locales/ar-SA/header.ts",
@@ -6343,6 +5715,11 @@
                 "path": "src/locales/ar-SA/indicatorOffice.ts",
                 "kind": "import-statement",
                 "original": "./ar-SA/indicatorOffice"
+              },
+              {
+                "path": "src/locales/ar-SA/officialLetter.ts",
+                "kind": "import-statement",
+                "original": "./ar-SA/officialLetter"
               }
             ],
             "format": "esm"
@@ -6372,8 +5749,13 @@
             "imports": [],
             "format": "esm"
           },
+          "src/locales/en-US/officialLetter.ts": {
+            "bytes": 7292,
+            "imports": [],
+            "format": "esm"
+          },
           "src/locales/en-US.ts": {
-            "bytes": 319,
+            "bytes": 393,
             "imports": [
               {
                 "path": "src/locales/en-US/header.ts",
@@ -6399,6 +5781,11 @@
                 "path": "src/locales/en-US/indicatorOffice.ts",
                 "kind": "import-statement",
                 "original": "./en-US/indicatorOffice"
+              },
+              {
+                "path": "src/locales/en-US/officialLetter.ts",
+                "kind": "import-statement",
+                "original": "./en-US/officialLetter"
               }
             ],
             "format": "esm"
@@ -7074,6 +6461,348 @@
             ],
             "format": "esm"
           },
+          "src/pages/OfficialLetterWriting/components/HomeTab.tsx": {
+            "bytes": 8958,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/InsertTab.tsx": {
+            "bytes": 2029,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/LayoutTab.tsx": {
+            "bytes": 4371,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/utils/formatting.ts": {
+            "bytes": 1353,
+            "imports": [],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/ReviewTab.tsx": {
+            "bytes": 2051,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/utils/formatting.ts",
+                "kind": "import-statement",
+                "original": "../utils/formatting"
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/FileTab.tsx": {
+            "bytes": 1973,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/Ribbon.tsx": {
+            "bytes": 5679,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/HomeTab.tsx",
+                "kind": "import-statement",
+                "original": "./HomeTab"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/InsertTab.tsx",
+                "kind": "import-statement",
+                "original": "./InsertTab"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/LayoutTab.tsx",
+                "kind": "import-statement",
+                "original": "./LayoutTab"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/ReviewTab.tsx",
+                "kind": "import-statement",
+                "original": "./ReviewTab"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/FileTab.tsx",
+                "kind": "import-statement",
+                "original": "./FileTab"
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/EditorCanvas.tsx": {
+            "bytes": 3685,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./EditorCanvas.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/components/TableModal.tsx": {
+            "bytes": 2295,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "./TableModal.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/hooks/useDocumentEditor.ts": {
+            "bytes": 1992,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/hooks/useDocxExport.ts": {
+            "bytes": 3138,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/hooks/useDocxImport.ts": {
+            "bytes": 2357,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
+          "src/pages/OfficialLetterWriting/index.tsx": {
+            "bytes": 12898,
+            "imports": [
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "@ant-design/pro-components",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/.umi/exports.ts",
+                "kind": "import-statement",
+                "original": "@umijs/max"
+              },
+              {
+                "path": "antd",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/Ribbon.tsx",
+                "kind": "import-statement",
+                "original": "./components/Ribbon"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/EditorCanvas.tsx",
+                "kind": "import-statement",
+                "original": "./components/EditorCanvas"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/components/TableModal.tsx",
+                "kind": "import-statement",
+                "original": "./components/TableModal"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/hooks/useDocumentEditor.ts",
+                "kind": "import-statement",
+                "original": "./hooks/useDocumentEditor"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/hooks/useDocxExport.ts",
+                "kind": "import-statement",
+                "original": "./hooks/useDocxExport"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/hooks/useDocxImport.ts",
+                "kind": "import-statement",
+                "original": "./hooks/useDocxImport"
+              },
+              {
+                "path": "src/pages/OfficialLetterWriting/utils/formatting.ts",
+                "kind": "import-statement",
+                "original": "./utils/formatting"
+              },
+              {
+                "path": "./index.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              }
+            ],
+            "format": "esm"
+          },
           "src/.umi/plugin-layout/Logo.tsx": {
             "bytes": 3741,
             "imports": [
@@ -7148,7 +6877,7 @@
             "format": "esm"
           },
           "src/.umi/plugin-layout/Layout.tsx": {
-            "bytes": 5776,
+            "bytes": 5749,
             "imports": [
               {
                 "path": "src/.umi/exports.ts",
@@ -7209,7 +6938,7 @@
             "format": "esm"
           },
           "src/.umi/core/route.tsx": {
-            "bytes": 3465,
+            "bytes": 3499,
             "imports": [
               {
                 "path": "react",
@@ -7257,9 +6986,9 @@
                 "original": "@/pages/DocumentScanner/index.tsx"
               },
               {
-                "path": "src/pages/Home/index.tsx",
+                "path": "src/pages/OfficialLetterWriting/index.tsx",
                 "kind": "dynamic-import",
-                "original": "@/pages/Home/index.tsx"
+                "original": "@/pages/OfficialLetterWriting/index.tsx"
               },
               {
                 "path": "src/pages/Home/index.tsx",
@@ -7876,6 +7605,146 @@
               },
               {
                 "path": "./index.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./Ribbon.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./EditorCanvas.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./TableModal.module.less",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react/jsx-runtime",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "react",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "@ant-design/pro-components",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "antd",
+                "kind": "import-statement",
+                "external": true
+              },
+              {
+                "path": "./index.module.less",
                 "kind": "import-statement",
                 "external": true
               },
@@ -9123,8 +8992,11 @@
               "src/locales/ar-SA/indicatorOffice.ts": {
                 "bytesInOutput": 3534
               },
+              "src/locales/ar-SA/officialLetter.ts": {
+                "bytesInOutput": 14902
+              },
               "src/locales/ar-SA.ts": {
-                "bytesInOutput": 379
+                "bytesInOutput": 439
               },
               "src/locales/en-US/header.ts": {
                 "bytesInOutput": 715
@@ -9141,8 +9013,11 @@
               "src/locales/en-US/indicatorOffice.ts": {
                 "bytesInOutput": 1818
               },
+              "src/locales/en-US/officialLetter.ts": {
+                "bytesInOutput": 7927
+              },
               "src/locales/en-US.ts": {
-                "bytesInOutput": 389
+                "bytesInOutput": 451
               },
               "src/.umi/plugin-locale/localeExports.ts": {
                 "bytesInOutput": 5850
@@ -9219,6 +9094,45 @@
               "src/pages/DocumentScanner/index.tsx": {
                 "bytesInOutput": 14680
               },
+              "src/pages/OfficialLetterWriting/components/HomeTab.tsx": {
+                "bytesInOutput": 10718
+              },
+              "src/pages/OfficialLetterWriting/components/InsertTab.tsx": {
+                "bytesInOutput": 2490
+              },
+              "src/pages/OfficialLetterWriting/components/LayoutTab.tsx": {
+                "bytesInOutput": 5059
+              },
+              "src/pages/OfficialLetterWriting/utils/formatting.ts": {
+                "bytesInOutput": 1269
+              },
+              "src/pages/OfficialLetterWriting/components/ReviewTab.tsx": {
+                "bytesInOutput": 2605
+              },
+              "src/pages/OfficialLetterWriting/components/FileTab.tsx": {
+                "bytesInOutput": 2424
+              },
+              "src/pages/OfficialLetterWriting/components/Ribbon.tsx": {
+                "bytesInOutput": 4445
+              },
+              "src/pages/OfficialLetterWriting/components/EditorCanvas.tsx": {
+                "bytesInOutput": 3970
+              },
+              "src/pages/OfficialLetterWriting/components/TableModal.tsx": {
+                "bytesInOutput": 3078
+              },
+              "src/pages/OfficialLetterWriting/hooks/useDocumentEditor.ts": {
+                "bytesInOutput": 1776
+              },
+              "src/pages/OfficialLetterWriting/hooks/useDocxExport.ts": {
+                "bytesInOutput": 3181
+              },
+              "src/pages/OfficialLetterWriting/hooks/useDocxImport.ts": {
+                "bytesInOutput": 1894
+              },
+              "src/pages/OfficialLetterWriting/index.tsx": {
+                "bytesInOutput": 13352
+              },
               "src/.umi/plugin-layout/Logo.tsx": {
                 "bytesInOutput": 5514
               },
@@ -9229,10 +9143,10 @@
                 "bytesInOutput": 2965
               },
               "src/.umi/plugin-layout/Layout.tsx": {
-                "bytesInOutput": 5972
+                "bytesInOutput": 5893
               },
               "src/.umi/core/route.tsx": {
-                "bytesInOutput": 3522
+                "bytesInOutput": 3556
               },
               "src/.umi/core/polyfill.ts": {
                 "bytesInOutput": 23961
@@ -9241,7 +9155,7 @@
                 "bytesInOutput": 1939
               }
             },
-            "bytes": 226877
+            "bytes": 306892
           }
         }
       }

@@ -22,7 +22,7 @@ export default defineConfig({
     useLocalStorage: true,
   },
   layout: {
-    title: 'نظام المراسلات',
+    title: 'Masarsense',
     navTheme: 'realDark',
     siderWidth: 280,
   },
@@ -75,7 +75,7 @@ export default defineConfig({
     {
       name: 'new-official-letter',
       path: '/new-letter',
-      component: './Home',
+      component: './OfficialLetterWriting',
       icon: 'FileAddOutlined',
     },
     {

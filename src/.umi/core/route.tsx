@@ -16,7 +16,7 @@ export async function getRoutes() {
 '6': React.lazy(() => import(/* webpackChunkName: "p__UserManagement__index" */'@/pages/UserManagement/index.tsx')),
 '7': React.lazy(() => import(/* webpackChunkName: "p__IndicatorOfficeManagement__index" */'@/pages/IndicatorOfficeManagement/index.tsx')),
 '8': React.lazy(() => import(/* webpackChunkName: "p__DocumentScanner__index" */'@/pages/DocumentScanner/index.tsx')),
-'9': React.lazy(() => import(/* webpackChunkName: "p__Home__index" */'@/pages/Home/index.tsx')),
+'9': React.lazy(() => import(/* webpackChunkName: "p__OfficialLetterWriting__index" */'@/pages/OfficialLetterWriting/index.tsx')),
 '10': React.lazy(() => import(/* webpackChunkName: "p__Home__index" */'@/pages/Home/index.tsx')),
 '11': React.lazy(() => import(/* webpackChunkName: "p__Home__index" */'@/pages/Home/index.tsx')),
 '12': React.lazy(() => import(/* webpackChunkName: "p__Home__index" */'@/pages/Home/index.tsx')),
